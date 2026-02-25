@@ -1,0 +1,90 @@
+{
+  "tests": [
+    {
+      "id": "c09093e0-c3ae-451a-9351-7a5efb44cfd0",
+      "name": "SSC CGL Full Mock Test 1",
+      "examId": "9bf7492e-b7b1-4ac2-977d-b0c253c8db18"
+    },
+    {
+      "id": "67f5279b-03e1-4c92-bd5e-ad70a3f8401b",
+      "name": "SSC CGL Full Mock Test 1",
+      "examId": "9bf7492e-b7b1-4ac2-977d-b0c253c8db18"
+    }
+  ],
+  "questions": [
+    {
+      "id": "a4d3c836-283d-4c3b-b803-bbb8f7a081f9",
+      "question": "What is 20% of 200?",
+      "syllabusId": "fb283bc0-5c81-4188-a45c-5d5293782063",
+      "syllabus": {
+        "id": "fb283bc0-5c81-4188-a45c-5d5293782063",
+        "chapterName": "Percentage",
+        "subjectId": "79468470-53a6-4a35-99c3-c114265686ec",
+        "subject": {
+          "id": "79468470-53a6-4a35-99c3-c114265686ec",
+          "subjectName": "Quantitative Aptitude",
+          "examId": "9bf7492e-b7b1-4ac2-977d-b0c253c8db18"
+        }
+      }
+    },
+    {
+      "id": "d254e8a0-61a2-4eff-90d7-55d9d0dc8fb2",
+      "question": "What is the output of 2 + '2' in JavaScript?",
+      "syllabusId": "fb283bc0-5c81-4188-a45c-5d5293782063",
+      "syllabus": {
+        "id": "fb283bc0-5c81-4188-a45c-5d5293782063",
+        "chapterName": "Percentage",
+        "subjectId": "79468470-53a6-4a35-99c3-c114265686ec",
+        "subject": {
+          "id": "79468470-53a6-4a35-99c3-c114265686ec",
+          "subjectName": "Quantitative Aptitude",
+          "examId": "9bf7492e-b7b1-4ac2-977d-b0c253c8db18"
+        }
+      }
+    },
+    {
+      "id": "961e4857-3a1c-4f67-8888-20599e75fe1d",
+      "question": "What is the output of 2 + '2' in JavaScript? qu2",
+      "syllabusId": "fb283bc0-5c81-4188-a45c-5d5293782063",
+      "syllabus": {
+        "id": "fb283bc0-5c81-4188-a45c-5d5293782063",
+        "chapterName": "Percentage",
+        "subjectId": "79468470-53a6-4a35-99c3-c114265686ec",
+        "subject": {
+          "id": "79468470-53a6-4a35-99c3-c114265686ec",
+          "subjectName": "Quantitative Aptitude",
+          "examId": "9bf7492e-b7b1-4ac2-977d-b0c253c8db18"
+        }
+      }
+    },
+    {
+      "id": "c17427b9-0a8f-4653-aef4-c34559aa0314",
+      "question": "What is the output of 2 + '2' in JavaScript? qu3",
+      "syllabusId": "fb283bc0-5c81-4188-a45c-5d5293782063",
+      "syllabus": {
+        "id": "fb283bc0-5c81-4188-a45c-5d5293782063",
+        "chapterName": "Percentage",
+        "subjectId": "79468470-53a6-4a35-99c3-c114265686ec",
+        "subject": {
+          "id": "79468470-53a6-4a35-99c3-c114265686ec",
+          "subjectName": "Quantitative Aptitude",
+          "examId": "9bf7492e-b7b1-4ac2-977d-b0c253c8db18"
+        }
+      }
+    }
+  ],
+  "testQuestions": [
+    {
+      "testId": "67f5279b-03e1-4c92-bd5e-ad70a3f8401b",
+      "questionId": "c17427b9-0a8f-4653-aef4-c34559aa0314"
+    },
+    {
+      "testId": "67f5279b-03e1-4c92-bd5e-ad70a3f8401b",
+      "questionId": "961e4857-3a1c-4f67-8888-20599e75fe1d"
+    },
+    {
+      "testId": "67f5279b-03e1-4c92-bd5e-ad70a3f8401b",
+      "questionId": "a4d3c836-283d-4c3b-b803-bbb8f7a081f9"
+    }
+  ]
+}
